@@ -17,3 +17,7 @@ Because none of the boards worked fully, I decided it was time to make the plung
 I looked at some breakout boards of the BH1750 and noticed that they made the pads very long, so in my newer designs I extended the solder pads and mask to hopefully promote better adhesion of the IC.
 
 At the time of writing this, I have already incremented up to v0.4. I've added multiple headers, mounting holes in the board, added solder bridge pads, and rearranged some IC/traces. v0.4 is probably the next revision that I will produce as well, as many of the goals I had since v0.1 have been implemented.
+
+# v0.4
+
+An order for v0.4 was placed on JLCPCB on 09/18/2021!
