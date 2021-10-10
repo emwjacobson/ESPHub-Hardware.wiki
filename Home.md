@@ -2,6 +2,14 @@ Welcome to the ESPHub-Hardware Wiki!
 
 I intend for this area to be more blog-style, where as I get physical boards made I can document what works with them and what I need to change.
 
+# Versioning
+
+For this project I am attempting to create many different versions and easily make them distinguishable from one another. To do this, I am doing my own take on Semantic Versioning. Each *Schematic* change will result in a new Minor version and each *PCB* change will result in a new Patch version. For example, v0.98.0 and v0.98.1 will have the same actual wiring, but the implementation on the PCB will be different. v0.98 and v0.99 will have different schematics from each other with respective changes to the PCB implementation.
+
+Because of this, software based on a certain Minor version should still work on different Patch versions, but software based on certain Minor versions may not be compatible with newer/older ones.
+
+I am still not sure how/when I will implement Major versioning, but my intent is to eventually follow Semantic Versioning correctly.
+
 # v0.1
 
 ![ESP v0.1](https://i.imgur.com/coO1seX.jpg)
