@@ -28,4 +28,18 @@ At the time of writing this, I have already incremented up to v0.4. I've added m
 
 # v0.4
 
-An order for v0.4 was placed on JLCPCB on 09/18/2021!
+~~An order for v0.4 was placed on JLCPCB on 09/18/2021!~~  
+Order received on 10/8/2021!
+
+![ESP v0.4](https://i.imgur.com/ChhOdzl.jpg)
+
+This is the second version that I have ordered, and am already preparing for the third. This time 3 devices came with the following problems:
+
+- 2 boards have BH1750s with pins not fully connected
+- 1 board had the Flash pin of the ESP-12F module left unsoldered
+
+I was able to reflow a dab of solder on all the disconnected pins and had all the boards working in 10 minutes.
+
+A day after I ordered the v0.4 boards, I realized the ground planes were causing some problems transferring heat from the ESP to the Temperature sensor. In future designs I have simply removed the ground plane, so hopefully it resolves this issue.
+
+My next step is to order unpopulated v0.5 PCBs, then transfer the components from the v0.1 boards to the v0.5 boards.
