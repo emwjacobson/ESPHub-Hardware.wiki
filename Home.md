@@ -43,3 +43,7 @@ I was able to reflow a dab of solder on all the disconnected pins and had all th
 A day after I ordered the v0.4 boards, I realized the ground planes were causing some problems transferring heat from the ESP to the Temperature sensor. In future designs I have simply removed the ground plane, so hopefully it resolves this issue.
 
 My next step is to order unpopulated v0.5 PCBs, then transfer the components from the v0.1 boards to the v0.5 boards.
+
+# v0.5
+
+An order for (an unassembled) v0.5 was placed on JLCPCB on 10/10/2021!
