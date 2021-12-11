@@ -46,4 +46,9 @@ My next step is to order unpopulated v0.5 PCBs, then transfer the components fro
 
 # v0.5
 
-An order for (an unassembled) v0.5 was placed on JLCPCB on 10/10/2021!
+~~An order for (an unassembled) v0.5 was placed on JLCPCB on 10/10/2021!~~
+Order received on 11/1/2021!
+
+Around this time I switched my focus towards school as midterms, exams, and eventually finals were approaching. Just recently (as of 12/11/2021) I have finished swapping all of the components from the v0.4 board to the v0.5 board!
+
+Unfortunately, the problem of the ESP heating the board itself still seems to persist, though this time it's more gradually and through the fiberglass itself rather than the copper...
